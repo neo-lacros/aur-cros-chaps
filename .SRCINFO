@@ -1,0 +1,36 @@
+pkgbase = cros-chaps
+	pkgdesc = ChromiumOS PKCS#11 client library (libchaps)
+	pkgver = 0.0.1
+	pkgrel = 1
+	url = https://chromium.googlesource.com/chromiumos/platform2/+/HEAD/chaps
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = clang
+	makedepends = compiler-rt
+	makedepends = cros-common-mk
+	makedepends = cros-dbus-bindings
+	makedepends = git
+	makedepends = gn
+	makedepends = lld
+	makedepends = llvm
+	makedepends = ninja
+	makedepends = pkgconf
+	makedepends = python
+	depends = cros-libbrillo
+	depends = cros-libchrome
+	depends = cros-metrics
+	depends = cros-system-api
+	depends = gcc-libs
+	depends = glibc
+	depends = nss
+	depends = openssl
+	depends = protobuf
+	options = !lto
+	source = platform2::git+https://chromium.googlesource.com/chromiumos/platform2.git#branch=main
+	source = 0001-fix-build-flags.patch
+	source = 0002-fix-missing-cstdint.patch
+	sha256sums = SKIP
+	sha256sums = 78862de9521bb5b084cf9150090d7295c0fa58a1758543cdc9b7a1af006e6e44
+	sha256sums = 68966f0877f5853087557c0b4b41ac26720dc7202cab5aba96be83ef00b8cbe4
+
+pkgname = cros-chaps

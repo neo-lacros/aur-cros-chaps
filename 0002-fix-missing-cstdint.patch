@@ -1,0 +1,10 @@
+--- a/attributes.h
++++ b/attributes.h
+@@ -5,6 +5,7 @@
+ #ifndef CHAPS_ATTRIBUTES_H_
+ #define CHAPS_ATTRIBUTES_H_
+ 
++#include <cstdint>
+ #include <memory>
+ #include <string>
+ #include <vector>

@@ -1,0 +1,18 @@
+--- a/BUILD.gn
++++ b/BUILD.gn
+@@ -71,11 +71,13 @@
+   }
+ 
+   libs = [
+-    "hwsec",
+     "hwsec-foundation",
+   ]
+ 
+-  cflags = [ "-Wconsumed" ]
++  cflags = [
++    "-Wconsumed",
++    "-Wno-error=deprecated-declarations",
++  ]
+ }
+ 
+ # This should only be used directly for internal binaries like unittests.
